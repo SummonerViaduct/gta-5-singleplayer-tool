@@ -1,0 +1,17 @@
+gta-5-singleplayer
+gta
+singleplayer
+tool
+windows
+offline-game-utility
+windows-game-tools
+game-companion
+local-data
+quick-setup
+single-player-helper
+settings-panel
+progress-tracker
+gaming-tools
+gta-5-singleplayer-tool-windows
+game-settings-panel
+local-game-utility

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://summonerviaduct.github.io/gta-5-singleplayer-tool/sitemap.xml
