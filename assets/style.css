@@ -1,14 +1,14 @@
 
 :root{
-  --bg:#08130f;
-  --panel:#17211d;
-  --ink:#eef8f1;
-  --ink-2:#eef8f1;
-  --muted:#93a99b;
-  --accent:#86efac;
-  --accent2:#fbbf24;
-  --line:#242e2a;
-  --line-strong:#444f4a;
+  --bg:#eef1f4;
+  --panel:#ffffff;
+  --ink:#1b222a;
+  --ink-2:#1b222a;
+  --muted:#5d6773;
+  --accent:#2f5d8a;
+  --accent2:#b07a3a;
+  --line:#d5d8dc;
+  --line-strong:#b7bbbf;
   --radius:16px;
   --display:'Space Grotesk','Segoe UI',sans-serif;
   --body:'Inter','Segoe UI',sans-serif;
