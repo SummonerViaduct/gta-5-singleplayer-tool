@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://summonerviaduct.github.io/gta-5-singleplayer-tool/"><img src="assets/hero.svg" alt="GTA 5 Singleplayer Tool panel preview" width="920"></a>
+<a href="https://summonerviaduct.github.io/gta-5-singleplayer-tool/"><img src="assets/hero.svg" alt="GTA 5 Singleplayer Tool preview banner" width="920"></a>
 </div>
 
 ## In one screen
@@ -71,34 +71,24 @@ Launch normally first. If the settings folder is read-only, close the app, run i
 ## Notes and answers
 
 <details>
-<summary>Does GTA 5 Singleplayer Tool need an internet connection?</summary>
+<summary>Which GTA 5 Singleplayer version does this work with?</summary>
 
-No. Every list, counter and note is written to a small folder on the machine you use, so gTA 5 Singleplayer sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+The panel is not wired into the GTA 5 Singleplayer binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it see or change my game files?</summary>
+<summary>Will GTA 5 Singleplayer online protection notice GTA 5 Singleplayer Tool?</summary>
 
-It does not read or modify the GTA 5 Singleplayer directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits GTA 5 Singleplayer files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will my data survive a restart?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+Everything lives in a data folder next to GTA 5 Singleplayer Tool itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does it run on Windows 11?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Both Windows 10 and Windows 11 in 64-bit mode run the build without extra components. Any recent machine with a display and a keyboard is enough; there is no GPU demand and no background service.
-</details>
-<details>
-<summary>Do I need an account or a licence key?</summary>
-
-Neither. The archive opens straight into the panel, no registration mail arrives, and no licence dialog interrupts a session. All records remain on your own storage exactly where you keep them.
-</details>
-<details>
-<summary>How is this different from a spreadsheet?</summary>
-
-The rows are pre-built around gTA 5 Singleplayer: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Trademarks
